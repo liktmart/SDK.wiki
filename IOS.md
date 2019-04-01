@@ -1,3 +1,8 @@
+###SDK下载地址
+链接: https://pan.baidu.com/s/1Z9SDuzPofqI6Bjhtd_XJEg 提取码: s9mx 复制这段内容后打开百度网盘手机App，操作更方便哦
+
+
+
 > ### iOS SDK 集成步骤
 
 * 在工程中的Frameworks中加入 `MGSVController.framework`。
