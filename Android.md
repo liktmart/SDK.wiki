@@ -1,3 +1,6 @@
+### SDK下载地址
+ 链接: https://pan.baidu.com/s/1Z9SDuzPofqI6Bjhtd_XJEg 提取码: s9mx
+
 ### Android SDK 集成步骤
 
 SDK 包括两个个 AAR 文件\(mgsvcontrollerlib-release\_sec.aar、javadish.aar\)和一个jar 文件 \(migusqm-sdk.jar\)。以 Android Studio 开发环境为例，介绍使用步骤如下：
